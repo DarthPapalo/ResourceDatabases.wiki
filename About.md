@@ -1,10 +1,8 @@
-# Welcome to the Resource Databases documentation!
-
 > [!NOTE]
 > The documentation is a work in progress. Currently, the plugin is very simple and straightforward, the documentation aims to help understand all the features and how they can be useful in your development with the Godot Engine.
 
-## Introduction 📝
-### 1. Why should you use the plugin? 🤔
+# Introduction 📝
+## 1. Why should you use the plugin? 🤔
 The ***Resource Databases*** plugin for Godot Engine enables developers to handle static data in their projects using the resources system. *Resources* are data containers that can handle all types supported by Godot, that's why they are the preferred option to handle static data in Godot projects.
 
 > [!TIP]
@@ -17,14 +15,14 @@ Godot expects resources to be accessed from file paths or UIDs, things that duri
 > [!NOTE]
 > The development of this plugin is focused on making it as integrated as possible with Godot. The plugin embraces the use of resources as data containers as this is the preferred way of managing data inside the engine.
 
-### 2. How does the plugin manage resources? 📦
+## 2. How does the plugin manage resources? 📦
 The plugin introduces a new resource, the ***Database*** (This class is well documented inside the engine, you can look for it inside the help search). The database resources are edited inside the editor that the plugin adds at the top of the editor interface:
 
 ![image](https://github.com/user-attachments/assets/de466d66-c925-45eb-8904-eaa902983cc5)
 
 Each database can have multiple **collections**, and in each collection, we can have several entries that represent the resources that hold the data. The database class has useful methods to access the entries from the different collections of the database and for loading the resources at runtime.
 
-### 3. How can I organize my data? 🗂
+## 3. How can I organize my data? 🗂
 In each database you can have several collections, for example, you can have an "items" collection. Inside each collection, you can also have categories, that will help you organize your collections further.
 
 Categories work like tags, later you can filter entries that have a tag, exclude another one, etc...
